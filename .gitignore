@@ -1,0 +1,14 @@
+# Environment files (keep .env private, only commit .env.example)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache and type-checker artifacts
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
